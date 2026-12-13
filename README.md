@@ -2,6 +2,10 @@
 
 A responsive React web application for calculating monthly loan EMI and total interest.
 
+## Live Demo
+
+https://emi-calc-nine.vercel.app/
+
 ## Features
 
 - Calculate monthly EMI from loan amount, annual interest rate, and tenure
