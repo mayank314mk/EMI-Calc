@@ -1,0 +1,177 @@
+:root {
+  font-family: Arial, sans-serif;
+  color: #222;
+  background: #f4f4f4;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 64px 20px;
+}
+
+.calculator {
+  width: min(100%, 680px);
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.intro {
+  margin: 0 0 24px;
+  color: #666;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.calculator-card {
+  overflow: hidden;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.input-panel {
+  display: grid;
+  gap: 20px;
+  padding: 24px;
+}
+
+.field {
+  display: grid;
+  gap: 7px;
+}
+
+.field label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.input-wrap {
+  display: flex;
+  width: 100%;
+  height: 44px;
+  align-items: center;
+  border: 1px solid #c9c9c9;
+  border-radius: 5px;
+  background: #fff;
+}
+
+.input-wrap:focus-within {
+  border-color: #555;
+  outline: 2px solid rgba(0, 0, 0, 0.08);
+}
+
+.input-wrap.has-error {
+  border-color: #b42318;
+}
+
+.input-wrap input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  padding: 0 12px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #222;
+  font-size: 15px;
+}
+
+.input-wrap input::-webkit-inner-spin-button,
+.input-wrap input::-webkit-outer-spin-button {
+  margin: 0;
+  appearance: none;
+}
+
+.input-wrap input[type="number"] {
+  appearance: textfield;
+}
+
+.input-affix {
+  flex: 0 0 auto;
+  color: #555;
+  font-size: 14px;
+}
+
+.input-affix.prefix {
+  padding-left: 12px;
+}
+
+.input-affix.suffix {
+  padding-right: 12px;
+}
+
+.field-error {
+  color: #b42318;
+  font-size: 12px;
+}
+
+.results {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  padding: 20px 24px;
+  border-top: 1px solid #e5e5e5;
+  background: #fafafa;
+}
+
+.result {
+  display: grid;
+  gap: 8px;
+}
+
+.result span {
+  color: #555;
+  font-size: 13px;
+}
+
+.result strong {
+  font-size: 20px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 480px) {
+  .page {
+    padding: 40px 16px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .input-panel {
+    padding: 20px;
+  }
+
+  .results {
+    gap: 12px;
+    padding: 18px 20px;
+  }
+
+  .result strong {
+    font-size: 17px;
+  }
+}
